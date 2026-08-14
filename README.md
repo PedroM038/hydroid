@@ -21,6 +21,18 @@ npm run typecheck
 npm run build
 ```
 
+## Publicar no GitHub Pages
+
+O workflow `.github/workflows/deploy-pages.yml` compila o projeto e publica somente a pasta `dist` quando há um push na branch `main`.
+
+No GitHub, acesse **Settings → Pages → Build and deployment** e selecione **GitHub Actions** como `Source`. Depois, execute o workflow **Deploy GitHub Pages** ou faça um novo push em `main`.
+
+Para este repositório, a URL esperada é:
+
+```text
+https://pedrom038.github.io/hydroid/
+```
+
 ## Estrutura
 
 - `src/components`: capítulos narrativos e componentes interativos;

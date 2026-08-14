@@ -14,7 +14,7 @@ export function Brand({ inverse = false }: { inverse?: boolean }) {
   return (
     <a className={`brand ${inverse ? 'brand--inverse' : ''}`} href="#inicio" aria-label="HydroID — início">
       <span className="brand__mark" aria-hidden="true">
-        <img src="/logo.png" alt="" />
+        <img src={`${import.meta.env.BASE_URL}logo.png`} alt="" />
       </span>
       <span className="brand__name">Hydro<span>ID</span></span>
     </a>

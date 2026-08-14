@@ -1,0 +1,28 @@
+@keyframes dash-flow { to { stroke-dashoffset: -54; } }
+@keyframes hero-travel {
+  0%, 8% { offset-distance: 0%; opacity: 0; }
+  14% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+@keyframes orbit-pulse { 0%,100% { transform: scale(.97); opacity: .7; } 50% { transform: scale(1.03); opacity: 1; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes live-pulse { 0% { box-shadow: 0 0 0 0 rgba(174,226,57,.5); } 70% { box-shadow: 0 0 0 8px rgba(174,226,57,0); } 100% { box-shadow: 0 0 0 0 transparent; } }
+@keyframes attribute-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes packet-flow { to { stroke-dashoffset: -30; } }
+@keyframes marker-pulse { 0% { transform: scale(.65); opacity: .7; } 100% { transform: scale(1.8); opacity: 0; } }
+@keyframes shimmer { from { transform: translateX(-100%); } to { transform: translateX(160%); } }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@keyframes count-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .network-traveler { offset-distance: 54%; opacity: 1; }
+}
